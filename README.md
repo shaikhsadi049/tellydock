@@ -6,6 +6,12 @@ TellyDock is a media player for **your own** playlists and media servers, on And
 
 > **Founding 50:** the first 50 people who sign in and email [support@tellydock.com](mailto:support@tellydock.com) get a year of TellyDock Plus free.
 
+## Watch the short film
+
+[![Where We Left Off, a short film about two ways of watching TV](https://img.youtube.com/vi/3DeN8ZjSUPo/hqdefault.jpg)](https://youtu.be/3DeN8ZjSUPo)
+
+[Where We Left Off](https://youtu.be/3DeN8ZjSUPo) (3 minutes) · [the 1 minute cut](https://youtu.be/suQNirEKdI8). The people and voices are computer-generated.
+
 ## Download
 
 | Device | Where |
